@@ -1,0 +1,35 @@
+# Qt Creator user-specific files
+*.user
+*.user.*
+*.autosave
+.qt/
+
+# CMake build output
+/build/
+/cmake-build-*/
+/CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Testing/
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.wasm
+*.pdb
+
+# Temporary files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Environment secrets
+.env
+.env.*
+!.env.example

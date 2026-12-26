@@ -1,0 +1,23 @@
+ACTIVE CANVAS (10 balls)
+[PASS] Array bounds and values — five initialized entries; sum = 30
+[PASS] Ball set state (stopped or IDs 0–9) — checks the live canvas objects, not a hard-coded count
+[PASS] Ball movement between walls — position and velocity are updated normally
+[PASS] Right-wall bounce and separation — impact is reported once; the ball moves inward on the next frame
+[PASS] Bottom-wall bounce — the ball is clamped inside and its vertical velocity reverses
+[PASS] Top-left corner bounce — both velocity components reverse at a corner impact
+[PASS] Ten-ball boundary stress (10,000 frames) — every ball remains inside the legal rectangle
+[PASS] Karplus–Strong pluck and decay — silent buffer → +0.05/-0.05 excitation → 0.995 averaging decay
+[PASS] Per-ball pitch assignment — each ball receives its own semitone-shifted plucked-string voice
+9 passed, 0 failed
+
+STOPPED CANVAS (zero active balls is an intentional Stop state)
+[PASS] Array bounds and values — five initialized entries; sum = 30
+[PASS] Ball set state (stopped or IDs 0–9) — stopped state is empty by design; active state uses IDs 0–9
+[PASS] Ball movement between walls — position and velocity are updated normally
+[PASS] Right-wall bounce and separation — impact is reported once; the ball moves inward on the next frame
+[PASS] Bottom-wall bounce — the ball is clamped inside and its vertical velocity reverses
+[PASS] Top-left corner bounce — both velocity components reverse at a corner impact
+[PASS] Ten-ball boundary stress (10,000 frames) — every ball remains inside the legal rectangle
+[PASS] Karplus–Strong pluck and decay — silent buffer → +0.05/-0.05 excitation → 0.995 averaging decay
+[PASS] Per-ball pitch assignment — each ball receives its own semitone-shifted plucked-string voice
+9 passed, 0 failed
