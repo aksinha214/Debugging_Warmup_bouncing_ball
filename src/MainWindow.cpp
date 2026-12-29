@@ -69,7 +69,7 @@ MainWindow::MainWindow(QWidget *parent)
     volumeLabel->setObjectName(QStringLiteral("bottomLabel"));
     m_volumeSlider = new QSlider(Qt::Horizontal, bottom);
     m_volumeSlider->setRange(0, 100);
-    m_volumeSlider->setValue(55); // Same starting volume as the previous project.
+    m_volumeSlider->setValue(55); // Same starting volume
     m_volumeSlider->setFixedWidth(230);
 
     auto *pitchLabel = new QLabel(QStringLiteral("Base pitch (Hz)"), bottom);
